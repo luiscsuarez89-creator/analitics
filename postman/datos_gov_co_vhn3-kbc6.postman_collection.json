@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "datos.gov.co - vhn3-kbc6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Consulta del dataset de mediciones de exposición a campos electromagnéticos"
+  },
+  "item": [
+    {
+      "name": "Query dataset vhn3-kbc6",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-App-Token",
+            "value": "F5X1iif1iZrvHH3CvjP5Box2a",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://www.datos.gov.co/api/v3/views/vhn3-kbc6/query.json?$limit=50000",
+          "protocol": "https",
+          "host": [
+            "www",
+            "datos",
+            "gov",
+            "co"
+          ],
+          "path": [
+            "api",
+            "v3",
+            "views",
+            "vhn3-kbc6",
+            "query.json"
+          ],
+          "query": [
+            {
+              "key": "$limit",
+              "value": "50000"
+            }
+          ]
+        },
+        "description": "Endpoint SODA v3 con App Token"
+      }
+    }
+  ]
+}
